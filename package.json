@@ -5,6 +5,10 @@
   "description": "Quickly open Claude Code in any directory with your preferred terminal.",
   "icon": "icon.png",
   "author": "stephendolan",
+  "owner": "jurre-jan_smit",
+  "contributors": [
+    "jurre-jan_smit"
+  ],
   "categories": [
     "Developer Tools",
     "Productivity"
